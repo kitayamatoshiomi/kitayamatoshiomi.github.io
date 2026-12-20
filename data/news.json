@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:43:12.107930+09:00",
+ "updated": "2026-12-20T10:38:15.447293+09:00",
  "edu": [
   {
    "title": "【写真・画像】デジタル教科書で文科省大臣指針 紙と併用中心、３０年度から | | 全国のニュース",
@@ -18,6 +18,12 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iazNwcHRYZGxQRnRKUmtzdWw1c3JzYm5vbFJPUHZEYmJ5UGRRWmp2QnRpX3BCUFAtYkVKQ04yRkN1a0lSSU1QcTVDZUlQOHlIX1Nab2tfOVlNQm1V?oc=5",
    "source": "リセマム",
    "time": "2026-12-19T18:29:04+09:00"
+  },
+  {
+   "title": "【次期学習指導要領】専門人材、質向上に課題 削減教科の学び確保も",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yQjNLbzgzZUtUTndvM0ZPVjBRLUZSWl85MW9FZTU5dmc1UDBodzgwaWZkQWxFMlJJM3EyWXBZcHRjSW9uT3N3YWZiYTlFOF9LdjZFdlhMaUZDejFQNnFMR21jcWI3Rjg?oc=5",
+   "source": "山陽新聞",
+   "time": "2026-12-19T15:21:38+09:00"
   },
   {
    "title": "文科省とNITE、1人1台端末の安全な使用を促す啓発チラシを作成",
@@ -48,12 +54,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11eFVoZGVxbDIzSFduRHNNMnZMS2dzUEhvVVkzRncwNTkwbUR5ajNNOGlDMHE1THJTWWFSdFJsYXNfbEI4Z25vc2lQVE5hd3cwOXRFRFMtY29MMjZGQ01xZno1STRSdGM?oc=5",
    "source": "山陽新聞",
    "time": "2026-12-19T01:22:26+09:00"
-  },
-  {
-   "title": "【写真・画像】【次期学習指導要領】専門人材、質向上に課題 削減教科の学び確保も | | プライムニュース",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NdXB1TE9oUFViTmtiaVpDZHRfaHpMWHN4OFFOVTRaenRzQzBYLUV3UXZkaHEySWgzRlJhdFY3eFlLd1RkVmkwcTJzVWR1SEJqWE5pOW5mTmRVM2Y3TWc?oc=5",
-   "source": "佐賀新聞",
-   "time": "2026-12-18T23:56:43+09:00"
   },
   {
    "title": "部活動の地域展開 移動手段確保へ国交省とも連携",
@@ -220,9 +220,45 @@
  ],
  "pub": [
   {
+   "title": "BOOKSHOPトランスビュー 大江戸中井店（東京） 老舗書店の灯を継ぎ、出版・流通のプロが挑む「街の本屋」の可能性",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NeDN0WVlFV0p3NW1WMmF5eDJLNWhjYjhmY3k2N0hsanlwVG9KYjFndWQ4ZEd1UDk5TGY3UVdNU2luWDBqU2ZyenVhd0REU2ZR?oc=5",
+   "source": "好書好日",
+   "time": "2026-12-20T10:09:28+09:00"
+  },
+  {
+   "title": "東野圭吾が新潮社で書きたがらなかった理由とは？出版業界で囁かれる過去の因縁から、「皇室と中国ネタ」が売れる週刊誌のリアルまで、記者たちが明かす’26年スクープの裏側",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5JWkRobHloVndwS3BkR19wVjNQMWNXb2xnaUIwU01OME9oVG8yaGJfc00wbGJZWEZiaEdJTGY3bGtvcms?oc=5",
+   "source": "日刊SPA!",
+   "time": "2026-12-20T08:53:55+09:00"
+  },
+  {
+   "title": "【VOCE2月号書店限定特典】「HACCO.PANDA」シートマスク、「アベンヌ」高保湿肌化粧水＆クリームをお試し！",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9iTFozS2VCcUYtMXphdDdfdmhJdV9HR3REb0lUU0U1R1pPZFpzUlY0RWdPZ1JnZlR0MmJsRllXR1pQMUxKUGc?oc=5",
+   "source": "VOCE",
+   "time": "2026-12-20T08:00:00+09:00"
+  },
+  {
+   "title": "「本で人生を豊かに」家具店内にオープンした書店に込めた願い（毎日新聞）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Q0x4S0FTMUplMi02TnFqOFhPVFp3Tk1hU0xtUlJkd1lTbGgxZ0xqdV9wQjEyZDI2M0NiUlQ0SExYaVRvejVBVm55MkZHdlBUUTlCalJCV3JOeE9OeDg3M3c1RkVDUTJBTmdVdjlyb0EzSUpsWWJQTU81XzVWaEE?oc=5",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-20T07:49:26+09:00"
+  },
+  {
+   "title": "出版社サイトのPV、5年でほぼ半減――文春オンラインも6割減、SNSとAIの「ゼロクリック」が入り口を奪う",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5CN3AtcFlvU2tjd3NJRHAwMHIwb0t5Yk9yQ2xSQWFET0lFRWtIekZpUjZpRU9RLWVmYlptdDJrTTRlTkk?oc=5",
+   "source": "shiritomo",
+   "time": "2026-12-20T07:47:08+09:00"
+  },
+  {
+   "title": "プーチンに「逆指名手配」された日本人女性、大谷翔平と水原一平の「本当の関係」…銀座堂書店ランキング【11月】",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YNE8wMGlsby0zYTBwQ042QkYxQkhIZHhMbTJfZGllZDhab1MtSld3MUl1dHIyWjRxMHVEZmtheHFwMXRNOWNxRk1GbjBFNWp6VFZpOGdZZFA?oc=5",
+   "source": "AERA DIGITAL",
+   "time": "2026-12-20T07:00:00+09:00"
+  },
+  {
    "title": "子供の本専門店の奥にブックバー　東京・神保町の「リリパット」　絵本に出合い人に出会う　現着しました！",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUDQ3Z3B6UFNyYkZvZm1NS0pXZXJMRHhpUGNvdEpFaldqbjhVRjFPOFY2a2VScDRGWE5kbnBrVUNOMWM5X3hxTXJ6Y3lYelVwNElIMGx6Nm9pQUZMdTVYOWFyX0l4S1Q0cVVRanZNV1laYWpGZmFkbGRNR19ldnpsMWlhbmxIRFRteDBV0gGQAUFVX3lxTE1jdlVlamhjSGZZZmo1NWVqUWlEd3Y3dmkxeTIzd3FzbnFhTFhoMmdDc0dqT1VOd2twei14TW92ZzY2eU53UXBONEc5QjhlQm1pQkZDMFBuSWpIM3pFOUFNT2xhbTlua2REZkhEdE1lRVpkeHFwWkV5UzJlcTliMmhoNHZGLXExZkVCYmg1WE9rdA?oc=5",
-   "source": "Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ2VWNFNkQ2Vyd3A0YTFQcXlGMHdQRm82TGdtakU5QUJNVEpOalZWQS1uSFNjZGl5bjlPdloydlBnbk1VSTdNa01pRE5WRl9uMzJGWXY0Z3JqeUFpOHJUanF1TUxyLWU1NFF4YzExWFp4dVA0M0pjejdDU3RnQkx6RWhNMi1jSm1CYUQ0eVRxb1BUN19DN09IMzl4QWg0eHQ1eXZ30gGjAUFVX3lxTE5nZVY0U2RDZXJ3cDRhMVBxeUYwd1BGbzZMZ21qRTlBQk1USk5qVlZBLW5IU2NkaXluOU92WjJ2UGduTVVJN01rTWlETlZGX24zMkZZdjRncmp5QWk4clRqcXVNTHItZTU0UXhjMTFYWnh1UDQzSmN6N0NTdGdCTHpFaE0yLWNKbUJhRDR5VHFvUFQ3X0M3T0gzOXhBaDR4dDV5dnc?oc=5",
+   "source": "ｄメニューニュース",
    "time": "2026-12-20T07:00:00+09:00"
   },
   {
@@ -280,6 +316,12 @@
    "time": "2026-12-19T21:49:58+09:00"
   },
   {
+   "title": "大人が“沼る”ちいかわ～移動書店主のつぶやき（５７）",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MY0dKNWFISlFHNmNySG15My13Y3Nuc2dvdThxNDMtLXNwRUNmMnYyTjhVbG9OdEJ4YUF5S3B4Y2NwVjlFcU1obzg4WjAwRjdWUDJoMjN3dGVQN3NlQzNmOG1YdWdRbkVhUC1MNHNadWFYNzA?oc=5",
+   "source": "十勝毎日新聞",
+   "time": "2026-12-19T20:19:11+09:00"
+  },
+  {
    "title": "【川越市】昭和10年創業。蔵造りの町並みにある老舗書店「本の店 太陽堂」が閉店へ。",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VcHZoVXRuTER3M2Rkak9yRW14Nkh1WlVPUUxCRXFVMlZJZzd0aUNoTzluVmo4UGZGUUVNdXF6LXhfUi1sVzZGZnAtYy16ODlacXNtMlZ5UDczUjRRMmxHMVg3U28tcGJRV0VR?oc=5",
    "source": "埼玉マガジン",
@@ -316,12 +358,6 @@
    "time": "2026-12-19T14:30:00+09:00"
   },
   {
-   "title": "【連載】｢コレが〝ウリ〟です ～独立系書店の創意工夫～｣㉕ 本屋lighthouse（千葉市花見川区） 理念に賛同する同士を増やす",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1M28zM0w0MTJnZS1GQlo4RkhSMWliazBxN0diUTNlVlBoT3VEMVh1eEhySmE3aDJOM1lUWTFIVUJia2JQcjlOV2dCT2tuUmpBdXc?oc=5",
-   "source": "文化通信",
-   "time": "2026-12-19T14:18:22+09:00"
-  },
-  {
    "title": "乃木坂46岡本姫奈、1st写真集『運命のふりをして』書店別ポスター＆ポストカード絵柄・計21種を大公開！撮影エピソードもたっぷり（THE FIRST TIMES）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ha2NiZmpUS1Y0dmFhSXNoSzlKTURfQkloOVgteG82dFBfdXRwc0ZjdTlmYVBjTUJkRUEzeWZCN0ptanh1QUgtS1pDZHFzSHVNRG5ySGJsM0xvUVljZ09oN1RVazM2YXpTNUpoaTUtR3Mxb0ZXSlRVSHhvOVRGbk0?oc=5",
    "source": "Yahoo!ニュース",
@@ -334,40 +370,16 @@
    "time": "2026-12-19T13:23:07+09:00"
   },
   {
-   "title": "「代官山 蔦屋書店」限定のご当地おみやげ。オープン15周年を記念したオリジナルデザインの「旅するマグネット」発売",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02M3dNb2F3MkNuNGhwaEVRNnJrcEZ1OHMybFE1VG4xYjFPWDJ1X25rUlJfbkpuRThVOElHTkNaUTVLSTQ4ekpCLXYtcHZrTEVIU0N3U2dVTGs?oc=5",
-   "source": "Ameba News [アメーバニュース]",
-   "time": "2026-12-19T13:12:03+09:00"
-  },
-  {
    "title": "株式会社紀伊國屋書店 同文舘出版株式会社と株式譲渡契約を締結",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbllFN3Q5WWROQWVNZE05ZF9rOTVoSTBQMFBhSmNqUlh4bUoxcGZQUTViV2RXcGtMaGd5WXo0TWE1V3k3R3c5V3k0a211bFM4NS1oblpTZ0NlOU84OXFtRG5hc0ZKUXRpSHBGN2QxTzlJbUhMRG9FSEN3Q2FITVcxalE0MlVueDRU?oc=5",
    "source": "北海道新聞デジタル",
    "time": "2026-12-19T12:09:53+09:00"
   },
   {
-   "title": "正和堂書店（大阪・今福鶴見）人気の秘密は季節ごとに変わる文庫ブックカバー【本屋はワンダーランドだ！】",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUbnR2Q1pMN1VyZ3NHNTlieUdVekVlUGJlSTZ0TUR5eDlIeS1pT3ZVY3VVeTV1QndyOXVzSlBrclFueGMxUHkzbk1Fc2FacE15Wl83Q20yanV5bkUxR0dZ?oc=5",
-   "source": "千葉テレビ放送株式会社",
-   "time": "2026-12-19T11:26:35+09:00"
-  },
-  {
    "title": "早見和真『春までのセンセイ』書店POPコンテスト結果発表 受賞13店舗で書き下ろしエッセイ配布＆サイン会も（リアルサウンド）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00ZTZTemhnN0tDQnkwOHdOV2tRMEZhQ0FXTGFtUkt2QXNlTGFQbG04dWJDUlh3VDZaanp6VEF5WjRpMnpRcVdPNkdIWUI2cVk4OVNjY2xfaHkwcWJ2bmRKTHZRX3VaSl9mbUkzUGJlOVR6dWQtQTliWXRfUVZfYUE?oc=5",
    "source": "Yahoo!ニュース",
    "time": "2026-12-19T11:02:50+09:00"
-  },
-  {
-   "title": "「思想の避難所」香港の独立系書店、国家安全維持法強化で相次ぎ閉店",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEMjc0VGFHUFJOZ0FVaHFlaFp1b2VoanMwUGxsZG1BcUVpZVlRRkl4WlVld0V0Zl9ralhVeXVTb3VqOUlaMWdHYzZ3ek9ybjUyYnFobEdQS0ViRGhTdnJSMzdhaw?oc=5",
-   "source": "中央日報",
-   "time": "2026-12-19T10:38:00+09:00"
-  },
-  {
-   "title": "【最高賞の一覧あり】「にいがた市民文学」入賞者が決定！入魂の作品たちを一冊に、新潟市内の24書店で販売",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NWWszbXMweEJTYnRPNm1ibkcxQTRhZG5aeW9VaXQ1WDFyQ19mU3p0SUgtSVVUbmVDSU5GdzhhOS1WUmZuS0hjQzVvb2cybW9rd3JnTlZwVWtvMFJfR2c?oc=5",
-   "source": "新潟日報",
-   "time": "2026-12-19T10:30:00+09:00"
   },
   {
    "title": "作家・深沢潮さんの名誉侵害認定。筆者と出版社に賠償命令",
@@ -400,30 +412,6 @@
    "time": "2026-12-19T07:00:00+09:00"
   },
   {
-   "title": "写真家・遠藤文香が銀座・蔦屋書店で個展「羊たちのゆくえ」、12月19日から",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCWnVUSzJ4ZWNQMk9FUXZWblFHbDVrT1hqS0lvX1hWZ1R2NU1nUG5KUHphOGw5TXg4M2xfbHZoU3BfcU53TEdHOF9TbU9LVWFGcVk4?oc=5",
-   "source": "WWDJAPAN",
-   "time": "2026-12-19T06:12:05+09:00"
-  },
-  {
-   "title": "韓国の元大統領・文在寅は書店員になった、70代を過ぎたら他人との競争をやめるべき理由",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02cmo4T3ExNzVqMGdKeVo0bG1qTE9NSDIzSVh3QlRHSXBOTlhYSi0wVUtaZE51N3lhZkhjMmpXXzAtLUhuNzg0UnhxOU9uQmc?oc=5",
-   "source": "現代ビジネス",
-   "time": "2026-12-19T06:09:27+09:00"
-  },
-  {
-   "title": "青森：子どもに本を 私もサンタ 困窮家庭向け 県内１３書店寄付２５日まで ：地域ニュース",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WNC11TVEzMXRwUnR6bGgzdnJ1dmNXbG56V09jeThLWXU1M2JUZmhsb3NJU093MExvUU5ueUs3VjEwQmVMN0E2Q0MwRjNCZ3hKQXREczFEMndjY2ZUR1Z4YlNvSTdQZ1JFNjM2dHJqblpfUQ?oc=5",
-   "source": "読売新聞",
-   "time": "2026-12-19T05:00:00+09:00"
-  },
-  {
-   "title": "『カッコウの許嫁』書店特典にネットざわつく「ヤバいよこれ」",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdDEyQUVMdUpSMlFDbkFiRkVRYVJfNVYyZF9KTk53MnlPTlFsZ3ZNa3dBTm9aVWJyLVB3YjAxQjU1Z21zMy1tc0dCTXhxTTNlMFBVUGFlTkNHRFpfODZnOUJZYnVSQl9jUmRIZG9HR0dRWFdod1ZjX3llaHNQMDZSS3JpNGxxVXpfcWc?oc=5",
-   "source": "山陽新聞",
-   "time": "2026-12-19T02:46:33+09:00"
-  },
-  {
    "title": "公取委、スマホ法施行1年の報告書公開など 日刊出版ニュースまとめ 2026.12.19",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9BR2hhWTJLQXhkOVBuUWRMbUVnLVBsVkdadVZLQlJ2cVp5R09Fa2V6WG1xUUYydlBXbzQ5emRBbnpfbFRxemc?oc=5",
    "source": "HON.jp",
@@ -434,6 +422,18 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TdUQtcFhqWm1JTkNkSElXRFJHWGxKMDBJcVY1WWo4aGV6UE1TMVVFQ0hxek9FOTlZNjdjM0tWUG95S0lQWFFuMENnQjNTbTBiZEE?oc=5",
    "source": "文化通信",
    "time": "2026-12-18T23:28:04+09:00"
+  },
+  {
+   "title": "沼津朝日が12月29日付で廃刊 創刊から74年、沼津の「まちの新聞」",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MTkFxeC1GUXJzYjZuM0g5OXM2TTJtYU0xVnFTQlVITmVuYW9IOHhSMGtIeE84VzBobk9lUG1Zb2JYbmh6NTdKb1BZZVBfM0NkSUE?oc=5",
+   "source": "文化通信",
+   "time": "2026-12-18T20:33:30+09:00"
+  },
+  {
+   "title": "書協 AI利用許諾の実証事業に応募 最大6億5000万円、学術・専門書を軸に データ整備から対価分配まで仕組み構築",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OdHQyWVRaUWY1WjJGRGZQOTdiNE01R0x2M1BCbk1uWlowbkxVNENnVzM2R3hVWTNoUVVKYWxOaVJmRmRwbXFsQ19iZGU4UDlLdUE?oc=5",
+   "source": "文化通信",
+   "time": "2026-12-18T19:08:57+09:00"
   }
  ]
 }
