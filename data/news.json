@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:14:07.564204+09:00",
+ "updated": "2026-12-21T06:50:14.339664+09:00",
  "edu": [
   {
    "title": "「情報」拡充、他教科減",
@@ -128,12 +128,6 @@
    "time": "2026-12-18T19:15:02+09:00"
   },
   {
-   "title": "NTT西日本、9大学12万人分の成績・証明書流出…近大は漏えいなし",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fNWdYYjg1bmNCTk9wZ0pubENFb2lsbk1Fb3ZTOG1IU3Y4a3EwMVZrZzhkYW5jb29GUXhlTnpULWFvQXBMdEZ5X2pDQ0lyQjhfalhWUEd5SUNrTG9oSFRXTWtTVHpxQQ?oc=5",
-   "source": "リセマム",
-   "time": "2026-12-18T19:15:02+09:00"
-  },
-  {
    "title": "文部科学省＝東京・霞が関 - 日本語教育、百億円超で調整 文科省、初期指導教室が柱 - 写真・画像(1/1)",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKSGhhV1BjaXdUNzIzUWxhYW5WZUxjWTZCUmh2NEN3RXlQNmVicHMzTFZUMzd1SDBMOVdPNXNZS0hTRUx5MzhqUFl5VEVpdHhlTmRLWThUaw?oc=5",
    "source": "西日本新聞me",
@@ -150,6 +144,12 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03S184bVFiSDV4ZDVBelFGVlVGUUZlZTJYazNLUTFGRnB0X2lGYk1LSzJ4RndNV3U2RnZ3ZXBVNC15ZEtKRE5VeE9pSVIxTDJTS0otRzA4NjZXV0F6MC05V0xmXzY?oc=5",
    "source": "佐賀新聞",
    "time": "2026-12-18T18:40:28+09:00"
+  },
+  {
+   "title": "NTT西日本、9大学12万人分の成績・証明書流出…近大は漏えいなし 2枚目の写真・画像",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UZE90VXFuT2pBajYzdWJTMl9GcFFRbWxWLUJyOHV1Y2VLNmV4N2NKYUo3TTMtOGtpakxMdnJIVTB6OFFpZkozOUl3eUh1UkN4VGMxall1YWlDR1BHMmJyYlkxbkZ6MnBxUXRibXZn?oc=5",
+   "source": "リセマム",
+   "time": "2026-12-18T18:15:02+09:00"
   },
   {
    "title": "【写真】日本語教育、百億円超で調整 文科省、初期指導教室が柱",
@@ -220,6 +220,36 @@
  ],
  "pub": [
   {
+   "title": "「書協、AI利用対価還元環境構築実証事業に応募」「公取委、スマホ法施行1年の報告書公開」など、週刊出版ニュースまとめ＆コラム #745（2026年12月13日～19日）",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5RekQ1QVpHcWUtLXgzNkZLRm0wVFpESXNxUHZLc0ZZZ3laZ1RZY2M2eGtQaFdfVlRtUmRNVlFSbzViVWRrVnc?oc=5",
+   "source": "HON.jp",
+   "time": "2026-12-21T06:04:17+09:00"
+  },
+  {
+   "title": "紀伊国屋書店ベストセラー",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QQnNfWlc4dzVXNzlKSmJGWmdiN3FFQ3prVDFkUGVKdFpvZG1Xc3Yzd1NhakowWEtkeGtLWnUwTTlwSWwzeUhJVG96WVJpMmxVQmo1LWdjdVg?oc=5",
+   "source": "日刊工業新聞",
+   "time": "2026-12-21T05:00:00+09:00"
+  },
+  {
+   "title": "首里城写真集 販売開始 県内書店や新報ストアで",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrRGQtZkRzN1RISzZJckttcWQwWkpxYmpCTmUtbEVyR2F1djB3cFpfMWc1ZE56TUNORllhMFZpZHpoWkZhN05TT0ppeHVFTFJYRGxLSkJXdFgtajZuaFN6U3h3?oc=5",
+   "source": "琉球新報デジタル",
+   "time": "2026-12-21T05:00:00+09:00"
+  },
+  {
+   "title": "【Gateインパクト】地球さんご賞　全国本部表彰　潮出版社賞　福井美織さん",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qZk9qcnVJLXhCOVhZTnNSYk5lVWpIMm9zYldSVjdCT1ptVTRDZXZKQnNzSXJIeTRzaVhDMWVic1lYYWJnZmZoVTEyaWxqT0loOWZLOUhCMDBSd0RKeVNKX3J1WVYwMzVWUm1pa3RQS3BSMGV4anfSAYIBQVVfeXFMT0RxU1dya0tScmhaQV8yakJwanduelNPZUUzLVdFMDk1QWk0Sk5IaEZYRmlJVEVFUmtXRXBnMWM3UEZ5NTF2OTI1R0pzZ0t4alpYZENiMXpTR0NUZ1hKREZTOWpua2JCTjE0WXNqQXJndndaaHVKYWdOSmhEY1VhLXV3Zw?oc=5",
+   "source": "大分合同新聞",
+   "time": "2026-12-21T03:00:00+09:00"
+  },
+  {
+   "title": "『カッコウの許嫁』書店特典にネットざわつく「ヤバいよこれ」",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UdThxejFiQWxfQlRXWExJSGh1YnlVUnZtSHh6OWZpY1A5ZFpGckx6VWRTRUx0OGlZTmw0Y2p1ZHFkazlSZHpVLUtDM093TlllRFBVOHp0OENNMmRBTXhuTXV5X2ZXU3M?oc=5",
+   "source": "山陽新聞",
+   "time": "2026-12-21T01:01:27+09:00"
+  },
+  {
    "title": "少年ABCの完璧な選択 - 【カリスマ書店員の激オシ本】結城真一郎著『少年ABCの完璧な選択』 高3のお薦め本に引き込まれ - 写真・画像(1/1)",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ic2JIQ3h5SnpEaEI1ZEIzSkloVy01MWt6VkNiZjh2bGJEc0hjQWc4RDdoWW1hR0xfS2U2Z2wyVW1SeVpHN0NQZUdJTDRaUEJ3QmV5VTBwcw?oc=5",
    "source": "西日本新聞me",
@@ -244,16 +274,10 @@
    "time": "2026-12-20T19:00:00+09:00"
   },
   {
-   "title": "『カッコウの許嫁』書店特典にネットざわつく「ヤバいよこれ」",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YZVZpU09GZ01CUEV5alNfcUZRNUhhVGFFUFRjV3h2TzgzTzgzYWlRMHYtbWdwaEc2V09uOENLRGFoem9tNWN4MVVvYzROcGc4elpITVc5YlFJNmZvaFg3UnhYZ2doUQ?oc=5",
-   "source": "福井新聞社",
-   "time": "2026-12-20T18:58:01+09:00"
-  },
-  {
    "title": "「本は未来を開く扉」書店でクリスマス会 自分で選んだ本と音楽に笑顔 愛媛",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aSEl6TVlORXg0TEpiR0pNakxaTzYzNFFLUHNrU3JGRkFuc2NUMWVMTFRYS2xhTFktMkh2bmhMaVpoaVBXSzJHZFN0cXFoTXRaamJCWHQxNXI0X3JCSlMwdVdUYWhRd00?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sMEE3SVdJM2FIMDVtRkZwcWR6eU9lT3M2VFh4eUx0ZU9IVE5xS3VHOERxdTBXRW1lQVB6al9IM3JDYUhLYXlrU2w0MGluTlZpVk9YZWtjb3BsZw?oc=5",
    "source": "TBS NEWS DIG",
-   "time": "2026-12-20T18:26:55+09:00"
+   "time": "2026-12-20T18:26:00+09:00"
   },
   {
    "title": "GCN文庫「開運！おみくじヒロインフェア！」が全国の書店にて開催決定",
@@ -286,12 +310,6 @@
    "time": "2026-12-20T14:16:50+09:00"
   },
   {
-   "title": "雑誌広告協会、デジタルタイアップ広告を「中央値」で相対評価する業界横断レポートを2027年1月始動",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBZ2pkakVFRHB3Q0FsNUZHRnRrUFU3RDBHT2tCblNoblBsczlCS2N4UzVoMzZPVXY0YXVDMkJDakZIQW1OVTNvVlpYMGsxOG5keThlYVJ0OWZwRUlPUEhkUWpFLW5HTktsNzRsQllR?oc=5",
-   "source": "au Webポータル",
-   "time": "2026-12-20T11:18:16+09:00"
-  },
-  {
    "title": "「ずっと欲しくてやっと買えた！」 紀伊國屋書店の“紙袋風トートバッグ”が大好評 「可愛すぎる」「軽くて耐久性あり」「こんなのずるいだろ。買う」（ねとらぼ）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tVmVFelF3bjRKRDIzQWFLaDJENF9McXdiVWZxQ3dlSDB4dG1KWTBWSVdnS1FCbHVfVnhIVVc0TXczbUttaElVc0pHOWhMM3d0UkI5ak5iclYxZ3lEd3pwUnQtc1RZa3huY0xaejlaME53cDJKNXozYUpTaDkzSFE?oc=5",
    "source": "Yahoo!ニュース",
@@ -316,8 +334,8 @@
    "time": "2026-12-20T10:00:00+09:00"
   },
   {
-   "title": "【画像】BOOKSHOPトランスビュー 大江戸中井店（東京） 老舗書店の灯を継ぎ、出版・流通のプロが挑む「街の本屋」の可能性 4/8 - ライブドアニュース",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GS2xHTnpVeXFDTW10TjdjRm92Q0dDb0FVdi0wZlZ6cnVhdGtWWVpreFZMV1ZWeTZBZmpYNTFVVzVaTW54UjdpVEw1cEgtUVlqelItYXFDYVUtRGt1dzNjdGwxRzBHcUI2YU9YUnZGV0h4MEtOTUNvZUFuN3o?oc=5",
+   "title": "【画像】BOOKSHOPトランスビュー 大江戸中井店（東京） 老舗書店の灯を継ぎ、出版・流通のプロが挑む「街の本屋」の可能性 7/8 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrQW05UGh5MXByRFMzSWtkTkhNbWRnLU9OSnlBRF90akhLcWxQQWdCeGQtbkdRY1EwYkZNUDZKbk16N1RGdXREWXQ3b1EwOGFyQUVua2RLSUl6M09RbElkeVBUc0pGY3BmNS1jQTZZWjNoNklhZjRhVGVxREo?oc=5",
    "source": "ライブドアニュース",
    "time": "2026-12-20T10:00:00+09:00"
   },
@@ -406,12 +424,6 @@
    "time": "2026-12-19T21:49:58+09:00"
   },
   {
-   "title": "大人が“沼る”ちいかわ～移動書店主のつぶやき（５７）",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MY0dKNWFISlFHNmNySG15My13Y3Nuc2dvdThxNDMtLXNwRUNmMnYyTjhVbG9OdEJ4YUF5S3B4Y2NwVjlFcU1obzg4WjAwRjdWUDJoMjN3dGVQN3NlQzNmOG1YdWdRbkVhUC1MNHNadWFYNzA?oc=5",
-   "source": "十勝毎日新聞",
-   "time": "2026-12-19T20:19:11+09:00"
-  },
-  {
    "title": "【連載】｢コレが〝ウリ〟です ～独立系書店の創意工夫～｣㉕ 本屋lighthouse（千葉市花見川区） 理念に賛同する同士を増やす",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1M28zM0w0MTJnZS1GQlo4RkhSMWliazBxN0diUTNlVlBoT3VEMVh1eEhySmE3aDJOM1lUWTFIVUJia2JQcjlOV2dCT2tuUmpBdXc?oc=5",
    "source": "文化通信",
@@ -422,18 +434,6 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yMXNHaW9LdG1DaTR5TVBnWFA1ZEpobjZfT1d0VFhobUZyS0tvZmVuMWJLLUpiam9ENlVLNU9ZQmZfX1ZvMUszSUNOajBPUG9QZ0E?oc=5",
    "source": "文化通信",
    "time": "2026-12-19T10:28:25+09:00"
-  },
-  {
-   "title": "こんまりが語る“世界に届く発信の秘訣” インスピレンサー著者向け講座に350人超が参加 読売・山口寿一氏もメッセージ",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JSUNQQ0VJeVFUUm84TU40LV9oLUZONm1EVUFINGRzcjdyR0dUdzk4MHJmRHc4TzVmc1dQOGtBQzN4TGl2SXNaTGYxQ2hjbTJFV2c?oc=5",
-   "source": "文化通信",
-   "time": "2026-12-19T01:33:09+09:00"
-  },
-  {
-   "title": "書協 AI利用許諾の実証事業に応募 最大6億5000万円、学術・専門書を軸に データ整備から対価分配まで仕組み構築",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OdHQyWVRaUWY1WjJGRGZQOTdiNE01R0x2M1BCbk1uWlowbkxVNENnVzM2R3hVWTNoUVVKYWxOaVJmRmRwbXFsQ19iZGU4UDlLdUE?oc=5",
-   "source": "文化通信",
-   "time": "2026-12-19T00:45:00+09:00"
   }
  ]
 }
