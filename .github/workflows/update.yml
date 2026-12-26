@@ -22,6 +22,10 @@ jobs:
           python-version: "3.12"
       - name: fetch news / market / weather
         run: python scripts/update.py
+      - name: news site (check articles and choose)
+        run: python scripts/site.py
+        continue-on-error: true   # ここが失敗しても、いつものデータ更新は続ける
+        timeout-minutes: 8
       - name: commit if changed
         run: |
           git config user.name "workbase-bot"
