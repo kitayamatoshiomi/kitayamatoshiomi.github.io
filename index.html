@@ -909,7 +909,7 @@ try {
     var box = document.getElementById("tdList");
     document.getElementById("tdAt").textContent = focusItems.length ? focusItems.length + " 件" : "";
     if (!focusItems.length) {
-      box.innerHTML = "<div class='none'>今日の分はまだ決まっていません。<br>朝、秘書と話して1〜3個を決めると、ここに出ます。<br><a href='#' id='tdOpen'>作業板を開く</a></div>";
+      box.innerHTML = "<div class='none'>ここでの表示は終了しました。<br><a href='#' id='tdOpen'>作業板を開く</a></div>";
     } else {
       box.innerHTML = focusItems.map(function (it, i) {
         var d = it.days || 1;
@@ -1045,7 +1045,6 @@ try {
   }
 
   // ================================================================= DATA (Notion / news)
-  var FALLBACK_NOTION = { updated: "2026-09-21T17:22:57+09:00", done: 485, today: 9, history: { "2026-09-21": 485 } };
   var news = null, newsTab = "edu", seenNews = null, lastDone = null;
   try { newsTab = localStorage.getItem("wb-news-tab") || "edu"; } catch (x) {}
   try { seenNews = JSON.parse(localStorage.getItem("wb-seen") || "null"); } catch (x) {}
@@ -1103,7 +1102,10 @@ try {
   });
 
   function loadData(first) {
-    getJSON("data/notion.json").then(renderNotion, function () { if (first === true) renderNotion(FALLBACK_NOTION); });
+    if (first === true) {                       // Notion の表示は 2026-12-26 に終了（新しい Work Base へ移した）
+      document.getElementById("doneN").textContent = "—";
+      document.getElementById("doneAt").textContent = "表示は終了しました";
+    }
     getJSON("data/news.json").then(function (j) {
       news = j; renderNews();
       var head = (j.edu && j.edu[0] && j.edu[0].url) + "|" + (j.pub && j.pub[0] && j.pub[0].url);

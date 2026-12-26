@@ -27,7 +27,6 @@ Chrome で「アプリとしてインストール」すると全画面のアプ�
 |---|---|
 | `index.html` | 本体（ツール一覧は `<script>` 冒頭の `TOOLS` を直す） |
 | `data/news.json` | ニュース（自動生成） |
-| `data/notion.json` | 完了数（自動生成。`history` に日ごとの件数） |
 | `scripts/update.py` | 上 2 つを作るスクリプト（標準ライブラリのみ） |
 | `.github/workflows/update.yml` | GitHub Actions で毎時 `update.py` を実行してコミット |
 | `manifest.webmanifest` / `icon.svg` | アプリとしてインストールする用 |
@@ -37,14 +36,9 @@ Chrome で「アプリとしてインストール」すると全画面のアプ�
 - リポジトリ：`kitayamatoshiomi/kitayamatoshiomi.github.io` → URL は https://kitayamatoshiomi.github.io/
 - 公開サイトなので誰でも見られる。載っているのはツールの URL（Drive フォルダ ID を含む）と完了件数のみ。Drive 側の共有は「制限付き」のままにしておくこと。
 
-## Notion 完了数を自動更新するには（1 回だけ）
+## Notion の表示は終了（2026-12-26）
 
-1. https://www.notion.so/my-integrations で「新しいインテグレーション」（内部）を作り、シークレットをコピー
-2. Notion の「📋 今週の作業板」ページ右上 … →「接続」→ 作ったインテグレーションを追加
-3. GitHub のリポジトリ → Settings → Secrets and variables → Actions → New repository secret
-   名前 `NOTION_TOKEN`、値にシークレットを貼る
-
-設定するまでは、9/21 時点の件数（485）が表示されたまま。
+公開の場所に置かないため、Notion の取得と `data/notion.json` をやめた。新しい Work Base が直接読む。
 
 ## 開発ログ
 

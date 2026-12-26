@@ -20,9 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: fetch news / notion
-        env:
-          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+      - name: fetch news / market / weather
         run: python scripts/update.py
       - name: commit if changed
         run: |

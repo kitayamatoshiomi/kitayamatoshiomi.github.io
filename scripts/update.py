@@ -1,7 +1,9 @@
 """Work Base のデータ更新スクリプト（GitHub Actions から毎時実行）。
 
 - data/news.json   : 教育・出版のニュース（Google ニュース RSS）
-- data/notion.json : Notion「今週の作業板」の完了済み件数（NOTION_TOKEN があるときだけ更新）
+- data/market.json / data/weather.json : 株価・為替・投信／天気
+
+Notion は 2026-12-26 に取得をやめた（公開の場所に置かないため）。
 
 標準ライブラリのみ。ローカルでも `python scripts/update.py` で動く。
 """
@@ -94,83 +96,6 @@ def update_news():
         res[k] = out[:NEWS_MAX]
     save("news.json", res)
     print("news:", {k: len(v) for k, v in res.items() if isinstance(v, list)})
-
-
-# ---------------------------------------------------------------- notion
-NOTION_PAGE = os.environ.get("NOTION_PAGE", "32667766d902813fb566d2e6d8d9513f")
-
-
-def notion_children(block_id, token):
-    items, cursor = [], None
-    while True:
-        url = f"https://api.notion.com/v1/blocks/{block_id}/children?page_size=100"
-        if cursor:
-            url += "&start_cursor=" + cursor
-        j = json.loads(fetch(url, {"Authorization": "Bearer " + token,
-                                   "Notion-Version": "2022-06-28"}))
-        items += j.get("results", [])
-        if not j.get("has_more"):
-            return items
-        cursor = j.get("next_cursor")
-
-
-def plain(block):
-    body = block.get(block.get("type"), {}) or {}
-    return "".join(t.get("plain_text", "") for t in body.get("rich_text", []))
-
-
-def update_notion():
-    token = os.environ.get("NOTION_TOKEN")
-    if not token:
-        print("notion: NOTION_TOKEN なし → スキップ")
-        return
-    blocks = notion_children(NOTION_PAGE, token)
-    done, today, section, week, focus = None, 0, "", [], []
-    ITEM = ("bulleted_list_item", "to_do", "numbered_list_item")
-    for b in blocks:
-        t = b.get("type", "")
-        text = plain(b)
-        if t.startswith("heading_"):
-            section = text
-        if "完了済み" in text and (t == "toggle" or b.get("has_children")):
-            kids = notion_children(b["id"], token)
-            done = sum(1 for k in kids if plain(k).strip())
-            section = ""
-            continue
-        if t in ITEM and text.strip():
-            if "今日の1" in section or "今日の１" in section:      # 🎯 今日の1〜3
-                v = text.strip()
-                if not v.startswith("（") and not v.startswith("("):
-                    focus.append(v)
-            elif "今日やること" in section:
-                today += 1
-            elif "今週中に終わらせる" in section:
-                week.append(text.strip())
-    if done is None:
-        print("notion: 「完了済み」ブロックが見つからない", file=sys.stderr)
-        return
-    prev = load("notion.json")
-    hist = prev.get("history", {})
-    hist[NOW.strftime("%Y-%m-%d")] = done
-    hist = dict(sorted(hist.items())[-90:])
-    # 「今週中に終わらせる」の件数は常に出す。中身（案件名）は公開サイトに載るので
-    # 既定では出さない。載せてよいと決めたら、リポジトリ変数 PUBLISH_WEEK=1 を立てる。
-    publish = str(os.environ.get("PUBLISH_WEEK", "")).lower() in ("1", "true", "yes", "on")
-    # 「今日の1〜3」は持ち越し日数も見せたいので、初めて見た日を覚えておく
-    seen = {k: v for k, v in (prev.get("focus_seen") or {}).items() if k in focus}
-    tstr = NOW.strftime("%Y-%m-%d")
-    for v in focus:
-        seen.setdefault(v, tstr)
-    items = []
-    for v in focus[:3]:
-        d = (NOW.date() - datetime.strptime(seen[v], "%Y-%m-%d").date()).days + 1
-        items.append({"t": v, "days": d, "since": seen[v]})
-    save("notion.json", {"updated": NOW.isoformat(), "done": done, "today": today,
-                         "focus": items, "focus_seen": seen,
-                         "week_count": len(week), "week": week if publish else [],
-                         "history": hist, "url": prev.get("url")})
-    print("notion: done", done, "today", today, "focus", len(items), "week", len(week))
-
 
 
 # ---------------------------------------------------------------- market / weather
@@ -294,7 +219,3 @@ if __name__ == "__main__":
             fn()
         except Exception as e:
             print(fn.__name__, "failed:", e, file=sys.stderr)
-    try:
-        update_notion()
-    except Exception as e:
-        print("notion failed:", e, file=sys.stderr)
