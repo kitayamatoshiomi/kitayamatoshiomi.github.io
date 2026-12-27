@@ -8,7 +8,8 @@ a{color:inherit;text-decoration:none}a[href]:hover{text-decoration:underline;tex
 .ro{margin-top:4px}
 /* 最初の画面 */
 .top{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.top nav{margin-top:52px;display:flex;flex-direction:column;align-items:center}
+.job{margin-top:24px;font-family:"Shippori Mincho","Yu Mincho",serif;font-size:13px}
+.top nav{margin-top:44px;display:flex;flex-direction:column;align-items:center}
 .top nav a{padding:12px 24px}
 /* 中のページ */
 .page{box-sizing:border-box;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:56px 24px}

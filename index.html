@@ -11,6 +11,7 @@
 <div class="top">
 <h1 class="name">北山俊臣</h1>
 <p class="ro">toshiomi kitayama</p>
+<p class="job">編集者 / 東洋館出版社</p>
 <nav>
 <a href="profile/">Profile</a>
 <a href="https://x.com/hensyu0510">X</a>
@@ -18,9 +19,11 @@
 <!-- <a href="work/">Work</a> ページができたら出す -->
 <a href="profile/#mail" id="contact">Contact</a>
 </nav>
+<p id="mail">kitayama*toyokan.co.jp<br>*を@に変えてください</p>
 </div>
 <script>
 // 迷惑メール対策：ソースにはアドレスをそのまま書かず、表示するときに組み立てる
-document.getElementById('contact').href='mailto:'+['kitayama','toyokan.co.jp'].join(String.fromCharCode(64));
+{const m=['kitayama','toyokan.co.jp'].join(String.fromCharCode(64)),a=document.createElement('a');
+a.href=document.getElementById('contact').href='mailto:'+m;a.textContent=m;document.getElementById('mail').replaceChildren(a)}
 </script>
 </body></html>
