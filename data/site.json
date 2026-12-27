@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T09:18:35.610403+09:00",
+ "updated": "2026-12-27T15:15:36.021072+09:00",
  "edu": [
+  {
+   "t": "群馬大の教員就職率75.3％、全国3位・関東トップ 国立大教員養成課程の就職率は6年連続上昇 文科省調査",
+   "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBa3AtQ3dLdUZ0QTdZZU5hMGZKOUFEUnV5RDJTbkdIakFTLVZMbzBSakJIaFRSQUNPNEdOWWx6dXhHTzRpSHZDajZn?oc=5",
+   "s": "みんなの学校新聞",
+   "d": "2026-12-26T19:20:35+09:00",
+   "a": "unknown",
+   "n": null,
+   "pr": false,
+   "th": "先生・働き方",
+   "k": "edu"
+  },
   {
    "t": "クアリア、次期学習指導要領の探究内容を整理したレポート公開",
    "u": "https://news.dellows.jp/1873471/",
@@ -32,17 +43,6 @@
    "n": null,
    "pr": false,
    "th": "予算・制度",
-   "k": "edu"
-  },
-  {
-   "t": "Press",
-   "u": "https://s.resemom.jp/pages/ad/atpress/release.html?pr_id=652480&charset=UTF-8",
-   "s": "リセマム",
-   "d": "2026-12-26T10:36:16+09:00",
-   "a": "unknown",
-   "n": null,
-   "pr": false,
-   "th": "学校・子ども",
    "k": "edu"
   },
   {
@@ -131,6 +131,17 @@
    "n": null,
    "pr": false,
    "th": "大学・入試",
+   "k": "edu"
+  },
+  {
+   "t": "東大松尾研、中学生から受講できる無料AI講座…受講生募集",
+   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DN3h1RXowY3FRNUN5by10SDVWV080b3Y0a2lvU1BCQWFTYk1ZbS1YSkNsY092S0NYbVpxQVI3RHZ6MHUzdGU3aTdwYWVpTWdfTXNBQ2toTV90eTFM?oc=5",
+   "s": "リセマム",
+   "d": "2026-12-25T19:00:03+09:00",
+   "a": "unknown",
+   "n": null,
+   "pr": false,
+   "th": "学校・子ども",
    "k": "edu"
   },
   {
@@ -268,6 +279,72 @@
  ],
  "pub": [
   {
+   "t": "代官山 蔦屋書店で、無添加グラノーラ「nom nom」がポップアップイベント「HAPPY CRUNCH YEAR！」開催",
+   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51a3NIWEg3N2hxcmdBS0hkbEFfR0xDQXd2S05tWnNmd0FCT2lnN2p0X0V1Zkt6RktndWhpU0ZfcXM5UnUtVlVSb3Ntam1qclFSR2RR?oc=5",
+   "s": "STRAIGHT PRESS",
+   "d": "2026-12-27T13:52:30+09:00",
+   "a": "unknown",
+   "n": null,
+   "pr": false,
+   "th": "書店",
+   "k": "pub"
+  },
+  {
+   "t": "12/27の19時まで！無料で楽しめる！六本松 蔦屋書店「ネスカフェ ドルチェ グスト ネオ」体験コーナー（福岡市中央区）【イベント】",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zVHRzY3JlRk5aTGNmUHRDS1lzQnpIT3RNbmF6b0JwX05RdlRYbmdKOFpla1pfeXFTQ2VOeGxXSzlSN2I5MXpsbXJSMkJ5dw?oc=5",
+   "s": "KBC九州朝日放送",
+   "d": "2026-12-27T12:21:03+09:00",
+   "a": "unknown",
+   "n": null,
+   "pr": false,
+   "th": "書店",
+   "k": "pub"
+  },
+  {
+   "t": "角打ち・焼き鳥屋・喫茶店…神戸の34名店活写 垂水の書店で写真展（朝日新聞）",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTOWF6ZzJWMDhwdThxaFF4eFpudnBKcUJmRHgzY0ppcHNyck9BbnZ5UzZQX1pvS3VTdlNhcjM3N2Z4T1lVdnBZaEgwTWVFcXI2QjZPNEJ6MnhXM3hWWTY4Z0g0RHNpRnAzRTJpMGx5Ym16MUM4YTROQ1oyZExCLTg?oc=5",
+   "s": "Yahoo!ニュース",
+   "d": "2026-12-27T10:45:00+09:00",
+   "a": "unknown",
+   "n": null,
+   "pr": false,
+   "th": "書店",
+   "k": "pub"
+  },
+  {
+   "t": "【出版 年末回顧】紙の市場が１兆円割れ 「非読社会」の行方は？",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGX0sxVlVnbTRMM0VPSFpTNkZjWExmU2E2NmNTaFZ6WVJZaU1FclZPcmE3djdEcXhFa2VuRmhURE95WW0ydDRtWGdvUTJEQQ?oc=5",
+   "s": "静岡新聞DIGITAL",
+   "d": "2026-12-27T10:20:00+09:00",
+   "a": "unknown",
+   "n": null,
+   "pr": false,
+   "th": "出版社・業界",
+   "k": "pub"
+  },
+  {
+   "t": "旅行本からスーツケースまで…教保文庫が手がけた旅行専門書店を訪ねた",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUMVp4VWdtOFNERUIwVm5MbWJsMEhnbzFwRmFCYTJmaWFGNmMxd3AxS19FSm9HM2xNS0szY2ktOGNraHhUQ0lEWE9udTVrS0YtSUE?oc=5",
+   "s": "매일경제",
+   "d": "2026-12-27T09:30:53+09:00",
+   "a": "unknown",
+   "n": null,
+   "pr": false,
+   "th": "書店",
+   "k": "pub"
+  },
+  {
+   "t": "秋田書店STORE10周年記念グッズ発売決定！！2026年12月27日(日)より順次発売開始！！",
+   "u": "https://shibuyatsutaya.tsite.jp/article/3058.html",
+   "s": "SHIBUYA TSUTAYA",
+   "d": "2026-12-27T09:15:01+09:00",
+   "a": "unknown",
+   "n": null,
+   "pr": false,
+   "th": "書店",
+   "k": "pub"
+  },
+  {
    "t": "老舗繊維企業×出版社が挑んだ『集中を支えるクッション』開発秘話「オンとオフ切り替え生産性向上を」",
    "u": "https://realsound.jp/book/2026/12/post-2625069.html",
    "s": "リアルサウンド",
@@ -279,21 +356,10 @@
    "k": "pub"
   },
   {
-   "t": "飛騨市唯一の書店３０日閉店 店主高齢化、１００年の歴史に幕 小林書店 店で配達先で人つなぐ",
+   "t": "飛騨市唯一の書店が閉店へ １００年の歴史に幕、店で配達先で人つなぐ",
    "u": "https://www.gifu-np.co.jp/articles/-/825793",
    "s": "岐阜新聞デジタル",
    "d": "2026-12-27T05:00:00+09:00",
-   "a": "unknown",
-   "n": null,
-   "pr": false,
-   "th": "書店",
-   "k": "pub"
-  },
-  {
-   "t": "秋田書店STORE10周年記念グッズ発売決定！！2026年12月27日(日)より順次発売開始！！",
-   "u": "https://shibuyatsutaya.tsite.jp/article/3058.html",
-   "s": "SHIBUYA TSUTAYA",
-   "d": "2026-12-26T21:14:54+09:00",
    "a": "unknown",
    "n": null,
    "pr": false,
@@ -488,28 +554,6 @@
    "k": "pub"
   },
   {
-   "t": "丸善ジュンク堂書店 来春、台湾・高雄に日本カルチャーの複合拠点をオープン 書籍・コミック・文具・IPグッズが集結",
-   "u": "https://www.nichima.co.jp/news-47735/",
-   "s": "文マガ",
-   "d": "2026-12-25T15:42:14+09:00",
-   "a": "unknown",
-   "n": null,
-   "pr": false,
-   "th": "書店",
-   "k": "pub"
-  },
-  {
-   "t": "Meta社内文書が流出、従業員が「AI回答が出版社のトラフィックを奪っている」と認める",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ra0FTeEFDVVBwczJKLTBBb1JmR2hHVEdQdWhOOTB1Wmx1S285aGVaTWFjdmtNTHNWS0JucFBOeWVnT0pjUTh3RTY1a2RzanlPR0ZYaG5oNG9iay1HXy1pOTliVENPcDBfX1dMc1VjdU1adXFX?oc=5",
-   "s": "BigGo ファイナンス",
-   "d": "2026-12-25T15:25:00+09:00",
-   "a": "unknown",
-   "n": null,
-   "pr": false,
-   "th": "出版社・業界",
-   "k": "pub"
-  },
-  {
    "t": "福岡金文堂 天神・新天町の本店を来年2月23日に閉店 本社事務所は福岡市南区へ移転",
    "u": "https://www.bunkanews.jp/article/487671/",
    "s": "文化通信",
@@ -518,17 +562,6 @@
    "n": null,
    "pr": false,
    "th": "書店",
-   "k": "pub"
-  },
-  {
-   "t": "【人事】白水社、新取締役に竹園公一朗氏",
-   "u": "https://www.shinbunka.co.jp/archives/15196",
-   "s": "新文化オンライン",
-   "d": "2026-12-25T12:34:12+09:00",
-   "a": "free",
-   "n": null,
-   "pr": false,
-   "th": "出版社・業界",
    "k": "pub"
   },
   {
@@ -576,17 +609,6 @@
    "k": "pub"
   },
   {
-   "t": "草思社 落語家・立川談慶30作目の著書『落語家が教える「うまく話す」より大切なこと』を刊行",
-   "u": "https://www.bunkanews.jp/article/487404/",
-   "s": "文化通信",
-   "d": "2026-12-24T09:26:40+09:00",
-   "a": "member",
-   "n": null,
-   "pr": false,
-   "th": "賞・作品",
-   "k": "pub"
-  },
-  {
    "t": "【SHINBUNYA～新聞屋の新分野～】毎日新聞社 ドキュメンタリー映画「東京上空300メートル」 調査報道をスクリーンへ 新たな伝え方に挑戦",
    "u": "https://www.bunkanews.jp/article/487268/",
    "s": "文化通信",
@@ -595,17 +617,6 @@
    "n": null,
    "pr": false,
    "th": "本の話題",
-   "k": "pub"
-  },
-  {
-   "t": "秋田書店『刃牙』シリーズ二次利用ガイドライン公開 YouTube・ニコニコで名シーンの二次利用・収益化可能",
-   "u": "https://www.sanyonews.jp/article/2043682?kw=NIB",
-   "s": "山陽新聞",
-   "d": "2026-12-24T00:00:00+09:00",
-   "a": "free",
-   "n": null,
-   "pr": false,
-   "th": "書店",
    "k": "pub"
   }
  ],
@@ -673,10 +684,6 @@
  ],
  "dropped": [
   {
-   "title": "全て公立進学、学習費６３４万円 過去最高、私立なら２２４９万円",
-   "why": "写真だけのページ"
-  },
-  {
    "title": "【中学受験】都内私立中の学費、2027年度は66校が値上げ…平均107万円 3枚目の写真・画像",
    "why": "写真だけのページ"
   },
@@ -721,16 +728,16 @@
    "why": "話題ちがい"
   },
   {
+   "title": "【特集】美少女ソウルライクに終末世界の書店！過去最大260タイトル超が集まった台湾「G-EIGHT 2026」で出会ったインディーゲーム3選 2枚目の写真・画像",
+   "why": "写真だけのページ"
+  },
+  {
+   "title": "【香川ファイブアローズ】株式会社宮脇書店と「カルチャーパートナー」契約を締結",
+   "why": "古い記事（12月3日）"
+  },
+  {
    "title": "〈全国の話題〉冒険家と作家 〝書店〟運営【文化・くらし／全国・海外】",
    "why": "話題ちがい"
-  },
-  {
-   "title": "「アイドルマスター SideM」新グッズ情報！「バインダーセット」「アクリル前髪クリップセット」が全国書店に登場します！",
-   "why": "話題ちがい"
-  },
-  {
-   "title": "書店から素敵な毎日をプロデュース！「アイドルマスター SideM」書店コラボキャンペーン第4弾を全国353店舗で開催！オリジナルしおりの配布や特別ポスター企画などを実施",
-   "why": "同じ話題の重なり"
   },
   {
    "title": "日刊出版ニュースまとめ 2026.12.27",
