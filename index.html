@@ -7,27 +7,20 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"北山俊臣","url":"https://kitayamatoshiomi.github.io/"},{"@type":"Person","name":"北山俊臣","alternateName":"Toshiomi Kitayama","jobTitle":"編集者","worksFor":{"@type":"Organization","name":"東洋館出版社"},"url":"https://kitayamatoshiomi.github.io/"}]}</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Shippori+Mincho&display=swap">
-<style>
-:root{color-scheme:light}
-body{margin:0;background:#fff;color:#1c1c1e;-webkit-text-size-adjust:100%}
-header{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
-  font:14px/1.4 "EB Garamond","Shippori Mincho","Yu Mincho",serif;letter-spacing:.1em}
-h1,p{margin:0}
-h1{font:400 22px/1.4 "Shippori Mincho","Yu Mincho",serif;letter-spacing:.49em;margin-right:-.49em}
-.ro{margin-top:4px}
-.job{margin-top:35px;font-family:"Shippori Mincho","Yu Mincho",serif;font-size:13px}
-.mail{margin-top:10px}
-a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
-</style></head><body>
-<header>
-<h1>北山俊臣</h1>
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="top">
+<h1 class="name">北山俊臣</h1>
 <p class="ro">toshiomi kitayama</p>
-<p class="job">編集者 / 東洋館出版社</p>
-<p class="mail" id="mail">kitayama*toyokan.co.jp<br>*を@に変えてください</p>
-</header>
+<nav>
+<a href="profile/">Profile</a>
+<a href="https://x.com/hensyu0510">X</a>
+<a href="https://www.facebook.com/toshiomi.kitayama">Facebook</a>
+<!-- <a href="work/">Work</a> ページができたら出す -->
+<a href="profile/#mail" id="contact">Contact</a>
+</nav>
+</div>
 <script>
 // 迷惑メール対策：ソースにはアドレスをそのまま書かず、表示するときに組み立てる
-{const m=['kitayama','toyokan.co.jp'].join(String.fromCharCode(64)),a=document.createElement('a');
-a.href='mailto:'+m;a.textContent=m;document.getElementById('mail').replaceChildren(a)}
+document.getElementById('contact').href='mailto:'+['kitayama','toyokan.co.jp'].join(String.fromCharCode(64));
 </script>
 </body></html>
