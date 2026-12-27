@@ -4,12 +4,13 @@
 body{margin:0;background:#fff;color:#1c1c1e;-webkit-text-size-adjust:100%;font:14px/1.4 "EB Garamond","Shippori Mincho","Yu Mincho",serif;letter-spacing:.1em}
 h1,h2,p{margin:0}
 a{color:inherit;text-decoration:none}a[href]:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
-.name{font:400 22px/1.4 "Shippori Mincho","Yu Mincho",serif;letter-spacing:.49em;margin-right:-.49em}
+.name{font:500 26px/1.4 "Shippori Mincho","Yu Mincho",serif;letter-spacing:.22em;margin-right:-.22em}
 .ro{margin-top:4px}
 /* 最初の画面 */
 .top{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .job{margin-top:24px;font-family:"Shippori Mincho","Yu Mincho",serif;font-size:13px}
-.top nav{margin-top:44px;display:flex;flex-direction:column;align-items:center}
+.top nav::before{content:"";width:14px;border-top:1px solid;margin-bottom:44px}
+.top nav{margin-top:52px;display:flex;flex-direction:column;align-items:center}
 .top nav a{padding:12px 24px}
 /* 中のページ */
 .page{box-sizing:border-box;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:56px 24px}
