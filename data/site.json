@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:37:04.567604+09:00",
+ "updated": "2026-12-27T09:18:35.610403+09:00",
  "edu": [
   {
    "t": "クアリア、次期学習指導要領の探究内容を整理したレポート公開",
@@ -57,19 +57,8 @@
    "k": "edu"
   },
   {
-   "t": "「強く豊かな日本」投資枠 文科省はAI環境整備や高校教育改革に",
-   "u": "https://www.kyobun.co.jp/article/2026122502",
-   "s": "教育新聞",
-   "d": "2026-12-25T20:55:00+09:00",
-   "a": "free",
-   "n": null,
-   "pr": false,
-   "th": "学校・子ども",
-   "k": "edu"
-  },
-  {
-   "t": "自殺対策に新交付金、日本版DBS再開発費も こども家庭庁予算案",
-   "u": "https://www.kyobun.co.jp/article/2026122503",
+   "t": "「横並び」の教育は再考を 次期振興基本計画に向け議論",
+   "u": "https://www.kyobun.co.jp/article/2026122504",
    "s": "教育新聞",
    "d": "2026-12-25T20:55:00+09:00",
    "a": "free",
@@ -90,8 +79,19 @@
    "k": "edu"
   },
   {
-   "t": "「横並び」の教育は再考を 次期振興基本計画に向け議論",
-   "u": "https://www.kyobun.co.jp/article/2026122504",
+   "t": "「強く豊かな日本」投資枠 文科省はAI環境整備や高校教育改革に",
+   "u": "https://www.kyobun.co.jp/article/2026122502",
+   "s": "教育新聞",
+   "d": "2026-12-25T20:55:00+09:00",
+   "a": "free",
+   "n": null,
+   "pr": false,
+   "th": "学校・子ども",
+   "k": "edu"
+  },
+  {
+   "t": "自殺対策に新交付金、日本版DBS再開発費も こども家庭庁予算案",
+   "u": "https://www.kyobun.co.jp/article/2026122503",
    "s": "教育新聞",
    "d": "2026-12-25T20:55:00+09:00",
    "a": "free",
@@ -200,6 +200,17 @@
    "k": "edu"
   },
   {
+   "t": "次期学習指導要領の答申をスライドに要約、全国の教育関係者へ無料で提供",
+   "u": "https://news.infoseek.co.jp/article/prtimes_000000016_000187173/",
+   "s": "Infoseek",
+   "d": "2026-12-25T15:45:33+09:00",
+   "a": "unknown",
+   "n": null,
+   "pr": false,
+   "th": "学習指導要領",
+   "k": "edu"
+  },
+  {
    "t": "予算案を閣議決定 教員確保へ、自治体の取り組みを全額負担 文科省",
    "u": "https://www.kyoiku-press.com/post-319919/",
    "s": "日本教育新聞",
@@ -222,13 +233,13 @@
    "k": "edu"
   },
   {
-   "t": "次期学習指導要領の答申をスライドに要約、全国の教育関係者へ無料で提供",
-   "u": "https://www.iza.ne.jp/pressrelease/prtimes/U7EIKWUGEVKSRAS7ENEA7DTVHQ/",
-   "s": "イザ！",
-   "d": "2026-12-25T14:00:00+09:00",
+   "t": "次期学習指導要領の答申サマリー、12月25日から無料受付",
+   "u": "https://news.dellows.jp/1862920/",
+   "s": "Dellows News",
+   "d": "2026-12-25T14:00:01+09:00",
    "a": "unknown",
    "n": null,
-   "pr": true,
+   "pr": false,
    "th": "学習指導要領",
    "k": "edu"
   },
@@ -253,20 +264,20 @@
    "pr": false,
    "th": "学習指導要領",
    "k": "edu"
-  },
-  {
-   "t": "【岡山大学】2026年度「プロジェクトマネジメント基礎研修」をスタート～文部科学省事業の研修提供機関として人材育成を推進～",
-   "u": "https://www.sanyonews.jp/article/2044495?kw=%E7%A6%8F%E7%A5%88",
-   "s": "山陽新聞",
-   "d": "2026-12-25T00:00:00+09:00",
-   "a": "free",
-   "n": null,
-   "pr": true,
-   "th": "大学・入試",
-   "k": "edu"
   }
  ],
  "pub": [
+  {
+   "t": "老舗繊維企業×出版社が挑んだ『集中を支えるクッション』開発秘話「オンとオフ切り替え生産性向上を」",
+   "u": "https://realsound.jp/book/2026/12/post-2625069.html",
+   "s": "リアルサウンド",
+   "d": "2026-12-27T09:00:01+09:00",
+   "a": "unknown",
+   "n": null,
+   "pr": false,
+   "th": "出版社・業界",
+   "k": "pub"
+  },
   {
    "t": "飛騨市唯一の書店３０日閉店 店主高齢化、１００年の歴史に幕 小林書店 店で配達先で人つなぐ",
    "u": "https://www.gifu-np.co.jp/articles/-/825793",
@@ -309,17 +320,6 @@
    "n": null,
    "pr": false,
    "th": "出版社・業界",
-   "k": "pub"
-  },
-  {
-   "t": "世界文化社 『NATIONAL GEOGRAPHIC KIDS YEARBOOK 2027』発売に合わせ、「ナショジオキッズ応援書店」キャンペーン実施中",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51YnljdEVTZTlJVTVYczE3bDk2VTNJNnVVZnJ3VFRiYVlPXzdCZnFTcTFrTDhkT0hEOHlKdXBnVlVPZjdKUUhXQllHdHo1ODB0UVE?oc=5",
-   "s": "文化通信",
-   "d": "2026-12-26T09:47:29+09:00",
-   "a": "unknown",
-   "n": null,
-   "pr": true,
-   "th": "書店",
    "k": "pub"
   },
   {
@@ -419,6 +419,17 @@
    "n": null,
    "pr": false,
    "th": "出版社・業界",
+   "k": "pub"
+  },
+  {
+   "t": "世界文化社 『NATIONAL GEOGRAPHIC KIDS YEARBOOK 2027』発売に合わせ、「ナショジオキッズ応援書店」キャンペーン実施中",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51YnljdEVTZTlJVTVYczE3bDk2VTNJNnVVZnJ3VFRiYVlPXzdCZnFTcTFrTDhkT0hEOHlKdXBnVlVPZjdKUUhXQllHdHo1ODB0UVE?oc=5",
+   "s": "文化通信",
+   "d": "2026-12-25T21:48:28+09:00",
+   "a": "unknown",
+   "n": null,
+   "pr": true,
+   "th": "書店",
    "k": "pub"
   },
   {
@@ -588,7 +599,7 @@
   },
   {
    "t": "秋田書店『刃牙』シリーズ二次利用ガイドライン公開 YouTube・ニコニコで名シーンの二次利用・収益化可能",
-   "u": "https://www.sanyonews.jp/article/2043682?kw=%E7%A6%8F%E7%A5%88",
+   "u": "https://www.sanyonews.jp/article/2043682?kw=NIB",
    "s": "山陽新聞",
    "d": "2026-12-24T00:00:00+09:00",
    "a": "free",
@@ -708,10 +719,6 @@
   {
    "title": "病薬の年収、大学・一般病院で大差なく",
    "why": "話題ちがい"
-  },
-  {
-   "title": "【香川ファイブアローズ】株式会社宮脇書店と「カルチャーパートナー」契約を締結",
-   "why": "古い記事（12月3日）"
   },
   {
    "title": "〈全国の話題〉冒険家と作家 〝書店〟運営【文化・くらし／全国・海外】",
