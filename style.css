@@ -18,3 +18,10 @@ a{color:inherit;text-decoration:none}a[href]:hover{text-decoration:underline;tex
 .page .name{margin-top:12px}.page .name a:hover{text-decoration:none}
 .txt{box-sizing:border-box;width:min(100%,320px);margin:32px 0;padding:36px 0;border:solid #1c1c1e;border-width:1px 0;font-family:"Shippori Mincho","Yu Mincho",serif;line-height:2.4}
 @media(prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+/* 本の表紙 */
+.work{max-width:936px;margin:0 auto;padding:72px 0 96px;text-align:center}
+.work header{margin-bottom:64px}.work .name{margin-top:12px}.work .name a:hover{text-decoration:none}
+.books{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.books a{aspect-ratio:3/4;background:#f5f3ee;display:flex;align-items:center;justify-content:center}
+.books img{display:block;width:auto;height:auto;max-width:72%;max-height:76%;box-shadow:1px 2px 5px rgba(0,0,0,.28);transition:transform .3s}
+.books a:hover img{transform:scale(1.03)}
